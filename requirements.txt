@@ -1,0 +1,8 @@
+streamlit
+torch
+torchvision
+faiss-cpu
+pillow
+requests
+streamlit-lottie
+SpeechRecognition
